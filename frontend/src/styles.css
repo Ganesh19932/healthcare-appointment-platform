@@ -1,0 +1,152 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+}
+
+* { box-sizing: border-box; }
+
+body, html, #root {
+  min-height: 100%;
+  margin: 0;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #111827;
+  color: white;
+}
+
+.app-header .brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.app-header nav {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.app-header a,
+.link-button {
+  color: #e5e7eb;
+  text-decoration: none;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.app-main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.form-card, .list-card, .dashboard-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+}
+
+button {
+  padding: 0.95rem 1.25rem;
+  border: none;
+  border-radius: 12px;
+  background: #1f2937;
+  color: white;
+  cursor: pointer;
+}
+
+button[type="button"] {
+  background: #4b5563;
+}
+
+.button-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: #1f2937;
+  background: #e5e7eb;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+.detail-card {
+  max-width: 760px;
+  margin: 0 auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+}
+
+.booking-form {
+  margin-top: 1.5rem;
+}
+
+.form-error { color: #b91c1c; }
+.form-success { color: #16a34a; }
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card {
+  padding: 1.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.card-actions button {
+  flex: 1;
+}
+
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.slot-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 0.8fr 0.8fr;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.form-card button[type="submit"] {
+  margin-top: 1rem;
+}

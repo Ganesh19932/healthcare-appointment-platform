@@ -1,0 +1,32 @@
+openapi: 3.0.0
+info:
+  title: Healthcare Appointment Management API
+  version: 1.0.0
+  description: API documentation for the Healthcare Appointment Management Platform
+
+servers:
+  - url: http://localhost:5000/api
+
+paths:
+  /health:
+    get:
+      summary: Check server health
+      responses:
+        '200':
+          description: Server is running
+
+components:
+  schemas:
+    User:
+      type: object
+      properties:
+        name:
+          type: string
+        email:
+          type: string
+        role:
+          type: string
+          enum:
+            - patient
+            - doctor
+            - admin
